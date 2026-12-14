@@ -1,0 +1,2 @@
+# Prompt Studio Pro
+Upload these files to the root of a GitHub repository. Settings > Pages > Deploy from a branch > main / root. Open the HTTPS Pages URL in Chrome. Allow camera and microphone. Video is recorded locally; script overlays are not recorded. Resolution and format depend on browser/device; aspect ratio is a camera preference and preview setting, not guaranteed output cropping. PWA installation depends on browser support. No backend.
